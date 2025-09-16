@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Form</title>
+  <link rel="stylesheet" href="form.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Booking Form</h2>
+    <form id="bookingForm">
+      <div class="form-group">
+        <label for="yard">Yard</label>
+        <select id="yard" required>
+          <option value="">Select</option>
+          <option value="HK">HK</option>
+          <option value="AU">AU</option>
+          <option value="OT">OT</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="liner">Liner Name</label>
+        <select id="liner" required>
+          <option value="">Select</option>
+          <option value="JACK">JACK</option>
+          <option value="SAMSON">SAMSON</option>
+          <option value="JOHN">JOHN</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="refNumber">Reference Number</label>
+        <input type="text" id="refNumber" maxlength="10" required>
+      </div>
+
+      <div class="form-group">
+        <label for="type">Type</label>
+        <select id="type" required>
+          <option value="">Select</option>
+          <option value="Type 1">Type 1</option>
+          <option value="Type 2">Type 2</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="bookingDate">Booking Date</label>
+        <input type="date" id="bookingDate" required>
+      </div>
+
+      <div class="form-group">
+        <label for="validityDate">Booking Validity Date</label>
+        <input type="date" id="validityDate" required>
+      </div>
+
+      <div class="form-group">
+        <label for="releaseTo">Release To</label>
+        <input type="text" id="releaseTo" required>
+      </div>
+
+      <div class="form-group">
+        <label for="vesselCarrier">Vessel Carrier</label>
+        <select id="vesselCarrier" required>
+          <option value="">Select</option>
+          <option value="MAERSK">MAERSK</option>
+          <option value="CMGCM">CMGCM</option>
+          <option value="MSC">MSC</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="vesselName">Vessel Name</label>
+        <input type="text" id="vesselName" required>
+      </div>
+
+      <div class="form-group">
+        <label for="voyageNumber">Voyage Number</label>
+        <input type="number" id="voyageNumber" required>
+      </div>
+
+      <div class="form-group">
+        <label for="arrivalDate">Arrival Date</label>
+        <input type="text" id="arrivalDate" readonly>
+      </div>
+
+      <div class="form-group">
+        <label for="departureDate">Departure Date</label>
+        <input type="date" id="departureDate" required>
+      </div>
+
+      <div class="form-group">
+        <label for="loadingPort">Loading Port</label>
+        <input type="text" id="loadingPort" required>
+      </div>
+
+      <div class="form-group">
+        <label for="dischargePort">Discharge Port</label>
+        <input type="text" id="dischargePort" required>
+      </div>
+
+      <div class="form-group">
+        <label for="destination">Destination</label>
+        <input type="text" id="destination" required>
+      </div>
+
+      <div class="form-group">
+        <label for="status">Status</label>
+        <select id="status" required>
+          <option value="">Select</option>
+          <option value="Pending">Pending</option>
+          <option value="Completed">Completed</option>
+          <option value="Expired">Expired</option>
+        </select>
+      </div>
+
+      <div id="contractFields">
+        <div class="form-group">
+          <label for="outContract">Out Contract</label>
+          <input type="text" id="outContract">
+        </div>
+
+        <div class="form-group">
+          <label for="blNumber">BL Number</label>
+          <input type="number" id="blNumber" maxlength="10">
+        </div>
+      </div>
+
+      <button type="submit" class="btn">Save</button>
+    </form>
+  </div>
+
+  <script src="form.js"></script>
+</body>
+</html>
